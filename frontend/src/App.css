@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.login-component{
+    background-image: url("../public/image2.jpeg");
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loginform{
+    background-color: aliceblue;
+    height: 400px;
+    width: 500px;
+}
+
+
+/* .Parentcontainer{
+    height: 80%;
+} */
+
+
+
+.bg-color{
+    background: #f1f8ff;
+}
+
+.container1{
+    background-color: antiquewhite;
+    height: 100px;
+    width: 180px;
+}
+
+.container2{
+    background-color: cadetblue;
+    height: 100px;
+    width: 180px;
+}
+
+.container3{
+    background-color:cornflowerblue;
+     height: 100px;
+    width: 180px;
+}
+.container4{
+    background-color:hotpink;
+  height: 100px;
+    width: 180px;
+}
+
+.msg{
+    background-color:rgb(74, 74, 226);
+    color: #f1f8ff;
+}
