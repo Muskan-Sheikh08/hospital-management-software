@@ -2,6 +2,8 @@ import React from 'react'
 import { RiDeleteBinFill } from "react-icons/ri";
 import { FaPlus } from "react-icons/fa";
 import { FaRegEdit } from "react-icons/fa";
+import { SlCalender } from "react-icons/sl";
+
 
 
 const Inventory = () => {
@@ -15,20 +17,65 @@ const Inventory = () => {
       </div>
 <hr />
 
-<div className='d-flex '>
-    {/* Search Bar */}
-  <div className="col-md-6 rounded">
-    <input
+
+<div className="m-2 ">
+<div className="row align-items-center g-3 mt-3">
+
+  {/* Search Bar */}
+  <div className="col-auto">
+    <input 
       type="text"
       className="form-control"
-      placeholder="Search Patients…"
-      style={{
-        padding: "5px",
-        borderRadius: "20px",
-        width:"30%"
-      }}
+      placeholder="Search ..."
+      style={{ width: "250px" }}
     />
   </div>
+
+  {/* Product Type */}
+  <div className="col-auto">
+    <select className="form-select">
+      <option>Product Type</option>
+      <option>Tablet</option>
+      <option>Syrup</option>
+      <option>Cream</option>
+      <option>Inhaler</option>
+      <option>Capsule</option>
+    </select>
+  </div>
+
+{/* In stock */}
+ <div className="col-auto">
+    <select className="form-select">
+      <option>In Stock</option>
+      <option>In Stock</option>
+      <option>Out of Stock</option>
+    </select>
+  </div>
+
+{/* expiry date */}
+  <div className="col-auto">
+    <input 
+      type="text"
+      className="form-control"
+    required 
+    placeholder='Expiry Date'
+    />
+  </div>
+
+{/* Manufacturer */}
+ <div className="col-auto">
+    <select className="form-select">
+      <option>Manufracturer</option>
+      <option>John's health Care</option>
+      <option>Patrikson Pvt Ltd</option>
+      <option>David's Ltd</option>
+      <option>Johnson & Johnson</option>
+      <option>Mickel's Lab</option>
+      <option>Joe's industries</option>
+    </select>
+  </div>
+
+</div>
 </div>
 
 <div className='p-4'>

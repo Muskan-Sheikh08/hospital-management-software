@@ -1,4 +1,8 @@
 import React from 'react'
+import { FaRegSmileBeam } from "react-icons/fa";
+import { GrAttachment } from "react-icons/gr";
+import { IoMdSend } from "react-icons/io";
+
 
 const Message = () => {
   return (
@@ -129,6 +133,19 @@ const Message = () => {
 <br />
 <div className="m-2 p-2 " style={{fontSize:"15px",color:"grey",float:"right" , textAlign:"right"}}>11.25am</div>
 </div>
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+{/* Type  */}
+<div className='d-flex  justify-content-between align-items-center'>
+ <div>
+  <div>  <FaRegSmileBeam/> Type a Message</div>
+  </div>
+  
+  <div >
+    <GrAttachment/>
+    <IoMdSend/>
+  </div>
+</div>
+
 
     </div>
     </div>
