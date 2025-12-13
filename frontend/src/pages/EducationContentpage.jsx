@@ -1,6 +1,7 @@
 import React from 'react'
 import Layout from '../components/common/Layout'
 import Education from '../components/inventory/Education'
+import EducationContent from '../components/doctors/EducationContent'
 
 
 const EducationContentpage = () => {
@@ -8,7 +9,7 @@ const EducationContentpage = () => {
     <Layout>
       <div style={{width: "70vw"}}>
       </div>
-      <Education/>
+      <EducationContent/>
     </Layout>
   )
 }
