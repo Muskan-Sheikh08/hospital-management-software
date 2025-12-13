@@ -102,7 +102,7 @@ const Message = () => {
 <div className='rounded shadow-lg p-2 m-2' style={{height:"90vh" , width:"50vw"}}>
     
 <div className='msg rounded'>
-    <div className='d-flex gap-2 '>
+    <div className='d-flex gap-2 p-1 '>
   <div className='d-flex '>
      <img src="https://img.freepik.com/premium-vector/business-man-avatar-profile_1133257-2431.jpg?semt=ais_hybrid&w=740&q=80" 
             alt="diet plan" style={{width:50, height:50, borderRadius: 50}}/>
@@ -133,16 +133,18 @@ const Message = () => {
 <br />
 <div className="m-2 p-2 " style={{fontSize:"15px",color:"grey",float:"right" , textAlign:"right"}}>11.25am</div>
 </div>
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><hr />
+
 {/* Type  */}
-<div className='d-flex  justify-content-between align-items-center'>
- <div>
-  <div>  <FaRegSmileBeam/> Type a Message</div>
+<div className='d-flex  justify-content-between align-items-center rounded shadow-lg' style={{height:"5vh" , width:"45vw"}}>
+ <div className='m-2 p-2 ' >
+  <div  style={{color:"grey"}}>
+      <FaRegSmileBeam className='m-2'/> Type a Message......</div>
   </div>
   
-  <div >
-    <GrAttachment/>
-    <IoMdSend/>
+  <div className='m-2 p-2' >  
+     <GrAttachment size={20} className='m-3'/>
+    <IoMdSend size={25} color='blue'/>
   </div>
 </div>
 
