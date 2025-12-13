@@ -32,7 +32,7 @@ const EducationContent = () => {
      <img src="https://cdn.prod.website-files.com/65302a23c6b1d938427b07fe/666c4a49e519be9e21c75d64_yoga%20blog%20photo.jpg"
             alt="diet plan" style={{width:120, height:120,borderRadius:10 }}/></div>
              <div className='m-2 p-2'>
-              <div style={{fontSize:"20px"}}>4 Nutritions to take Daily</div>
+              <div style={{fontSize:"20px"}}>Healthy Lifestyle</div>
               <div style={{fontSize:"15px" , color:"grey"}} className='m-2'>By Dr.Muskan</div>
             </div>
             </div>
@@ -43,7 +43,7 @@ const EducationContent = () => {
     <img src="https://www.safeena.org.uk/Safeena/wp-content/uploads/2023/03/food-pyrami-im.jpg"
             alt="diet plan" style={{width:120, height:120,borderRadius:10}}/></div>
              <div className='m-2 p-2'>
-              <div style={{fontSize:"20px"}}>4 Nutritions to take Daily</div>
+              <div style={{fontSize:"20px"}}>Healthy Diet to Follow</div>
               <div style={{fontSize:"15px" , color:"grey"}} className='m-2'>By Dr.Muskan</div>
             </div>
             </div>
