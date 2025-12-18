@@ -1,11 +1,13 @@
 import express from "express";
-import { getAllPatients } from "../controllers/patient-controller.js";
+import { getAllPatients, AddPatients, EditPatients,DeletePatients } from "../controllers/patient-controller.js";
 
 let router = express.Router()
 
 
 
 router.get("/patients",getAllPatients)
+router.post("/add-patients" , AddPatients)
+router.put("/edit-patients" , EditPatients)
+router.delete("/delete-patients" , DeletePatients)
 
-
-export default router;
+export default router; 
